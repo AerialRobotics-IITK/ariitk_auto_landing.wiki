@@ -15,5 +15,8 @@
 * **CameraToQuadMatrix** - This matrix is used to align camera axes along quad axes.
 * **QuadOrientationMatrix** - This matrix is used to align quad axes along world frame axis.
 
+***
+
  * CameraToQuadMatrix & QuadOrientationMatrix are basically  3*3 rotation matrices.  <br/>
  * Translational vector is just a simple shift of origin of the quad coordinate system to global world coordinates.
+
