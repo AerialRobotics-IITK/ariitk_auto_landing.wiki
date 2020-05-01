@@ -1,6 +1,6 @@
 ****IMAGE PREPROCESSING****
 
-The images from the camera was first converted to **HSV** color space and a thresholding algorithm is applied to obtain only the pixels of a certain color. The thresholding algorithm is an **important** part of the image preprocessing step as it avoids unwanted parts of the images(shadow of the helicopter). Further the contours of image are extracted  and is processed as described below.
+The images from the camera was first converted to **HSV** color space and a thresholding algorithm is applied to obtain only the pixels of a certain color. The thresholding algorithm is an **important** part of the image preprocessing step as it avoids unwanted parts of the images(_shadow of the quadcopter_). Further the contours of image are extracted  and is processed as described below.
 
 
 ****PLATFORM DETECTION****
