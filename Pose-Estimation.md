@@ -6,6 +6,7 @@
 ## Basic Concept of Pose Estimation
 * In pose estimation , we have pixel coordinates of husky and we want to find the global coordinates of husky.
 
+![Pose_estimation](images/pose_estimation.png "Pose_Estimation")
 
 ##   Basically , we need four matrices to get global coordinates - 
 * **InvcameraMatrix** - As we are converting pixel coordinates to global coordinates. To get camera matrix in rotors_simulator ,run -
