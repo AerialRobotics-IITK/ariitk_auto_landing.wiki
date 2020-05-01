@@ -1,0 +1,1 @@
+We have used mpc_controller(https://github.com/ethz-asl/mav_control_rw) for giving set_point to the firely.
